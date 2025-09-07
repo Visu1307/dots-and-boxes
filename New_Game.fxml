@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.New_GameController" fx:id="container">
+   <children>
+      <Label layoutX="498.0" layoutY="104.0" text="Enter Player Info" textFill="RED">
+         <font>
+            <Font name="OCR A Extended" size="60.0" />
+         </font>
+      </Label>
+      <Circle layoutX="356.0" layoutY="45.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="356.0" layoutY="124.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="432.0" layoutY="45.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Line endX="49.0" endY="-109.99999237060547" layoutX="307.0" layoutY="221.0" startX="49.0" startY="-163.0" stroke="#0009ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="102.0" endY="-186.0" layoutX="317.0" layoutY="231.0" startX="52.0" startY="-186.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Circle layoutX="1172.0" layoutY="56.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="1248.0" layoutY="127.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="1248.0" layoutY="56.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Line endX="49.0" endY="-109.99999237060547" layoutX="1199.0" layoutY="229.0" startX="49.0" startY="-163.0" stroke="#0009ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="102.0" endY="-186.0" layoutX="1133.0" layoutY="242.0" startX="52.0" startY="-186.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Circle layoutX="369.0" layoutY="696.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="369.0" layoutY="775.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="445.0" layoutY="775.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Line endX="49.0" endY="-109.99999237060547" layoutX="320.0" layoutY="872.0" startX="49.0" startY="-163.0" stroke="#0009ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="102.0" endY="-186.0" layoutX="332.0" layoutY="961.0" startX="50.0" startY="-186.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Circle layoutX="1248.0" layoutY="683.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="1172.0" layoutY="757.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle layoutX="1248.0" layoutY="757.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Line endX="49.0" endY="-109.99999237060547" layoutX="1199.0" layoutY="851.0" startX="49.0" startY="-163.0" stroke="#0009ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="102.0" endY="-186.0" layoutX="1134.0" layoutY="943.0" startX="50.0" startY="-186.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Circle fill="#ff1f1f" layoutX="419.0" layoutY="246.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fill="#ff1f1f" layoutX="497.0" layoutY="247.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fill="#ff1f1f" layoutX="497.0" layoutY="307.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Circle fill="#ff1f1f" layoutX="419.0" layoutY="307.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" />
+      <Line endX="112.0" endY="-186.0" layoutX="372.0" layoutY="433.0" startX="52.0" startY="-186.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="112.0" endY="-186.0" layoutX="372.0" layoutY="493.0" startX="52.0" startY="-186.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="115.0" endY="-196.0" layoutX="382.0" layoutY="503.0" startX="115.0" startY="-256.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Line endX="115.0" endY="-196.0" layoutX="304.0" layoutY="503.0" startX="115.0" startY="-256.0" stroke="RED" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" />
+      <Circle fill="#1100ff" layoutX="419.0" layoutY="413.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" style="color: blue;" />
+      <Circle fill="#1100ff" layoutX="497.0" layoutY="414.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" style="color: blue;" />
+      <Circle fill="#1100ff" layoutX="497.0" layoutY="474.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" style="color: blue;" />
+      <Circle fill="#1100ff" layoutX="419.0" layoutY="474.0" radius="13.0" stroke="BLACK" strokeType="INSIDE" style="color: blue;" />
+      <Line endX="112.0" endY="-186.0" fill="#1100ff" layoutX="372.0" layoutY="600.0" startX="52.0" startY="-186.0" stroke="#1d00ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" style="color: blue;" />
+      <Line endX="112.0" endY="-186.0" fill="#1100ff" layoutX="372.0" layoutY="660.0" startX="52.0" startY="-186.0" stroke="#1d00ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" style="color: blue;" />
+      <Line endX="115.0" endY="-196.0" fill="#1100ff" layoutX="382.0" layoutY="670.0" startX="115.0" startY="-256.0" stroke="#1d00ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" style="color: blue;" />
+      <Line endX="115.0" endY="-196.0" fill="#1100ff" layoutX="304.0" layoutY="670.0" startX="115.0" startY="-256.0" stroke="#1d00ff" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="10.0" style="color: blue;" />
+      <Label fx:id="play1" layoutX="552.0" layoutY="255.0" text="Player 1 :" textFill="RED">
+         <font>
+            <Font name="OCR A Extended" size="40.0" />
+         </font>
+      </Label>
+      <Label fx:id="play2" layoutX="540.0" layoutY="422.0" text="Player 2 : " textFill="#0009ff">
+         <font>
+            <Font name="OCR A Extended" size="40.0" />
+         </font>
+      </Label>
+      <TextField fx:id="p1" layoutX="822.0" layoutY="241.0">
+         <font>
+            <Font name="OCR A Extended" size="40.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="p2" layoutX="822.0" layoutY="408.0">
+         <font>
+            <Font name="OCR A Extended" size="40.0" />
+         </font>
+      </TextField>
+      <Hyperlink alignment="CENTER" contentDisplay="CENTER" layoutX="647.0" layoutY="574.0" minWidth="350.0" onMouseClicked="#Start_Game" prefHeight="26.0" prefWidth="242.0" style="-fx-background-color: black; -fx-border-color: blue; -fx-border-width: 10;" text="Start Game" textAlignment="CENTER" textFill="RED">
+         <font>
+            <Font name="Courier New" size="50.0" />
+         </font>
+      </Hyperlink>
+   </children>
+</AnchorPane>
